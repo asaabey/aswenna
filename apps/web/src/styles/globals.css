@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #16a34a;
+  --color-primary-dark: #15803d;
+  --color-primary-light: #86efac;
+
+  --color-condition-good: #22c55e;
+  --color-condition-average: #facc15;
+  --color-condition-poor: #ef4444;
+
+  --color-water: #0284c7;
+
+  --color-alert-info: #0284c7;
+  --color-alert-warning: #eab308;
+  --color-alert-critical: #dc2626;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* Safe area for mobile */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+/* Large touch targets */
+.touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+.touch-target-lg {
+  min-height: 56px;
+}
+
+.touch-target-xl {
+  min-height: 72px;
+}

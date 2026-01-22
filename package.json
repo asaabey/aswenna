@@ -1,0 +1,14 @@
+{
+  "name": "aswenna",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @aswenna/web dev",
+    "build": "pnpm --filter @aswenna/web build",
+    "preview": "pnpm --filter @aswenna/web preview",
+    "lint": "pnpm -r lint"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

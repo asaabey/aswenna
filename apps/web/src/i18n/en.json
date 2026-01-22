@@ -1,0 +1,133 @@
+{
+  "app": {
+    "name": "Aswenna",
+    "tagline": "Together we grow"
+  },
+  "nav": {
+    "home": "Home",
+    "report": "Report",
+    "area": "My Area",
+    "settings": "More"
+  },
+  "home": {
+    "welcome": "Welcome!",
+    "your_reports": "Your Reports",
+    "this_season": "This season",
+    "last_report": "Last report",
+    "days_ago": "{{count}} days ago",
+    "new_report": "New Report",
+    "alerts": "Alerts",
+    "no_reports": "No reports yet",
+    "first_report_cta": "Submit your first report to help your community"
+  },
+  "report": {
+    "title": "New Report",
+    "step": "Step {{current}} of {{total}}",
+    "back": "Back",
+    "next": "Next",
+    "growth_stage": {
+      "question": "What stage is your paddy crop?",
+      "sowing": "Sowing",
+      "tillering": "Tillering",
+      "flowering": "Flowering",
+      "harvesting": "Harvesting"
+    },
+    "condition": {
+      "question": "How does your crop look?",
+      "good": "Good",
+      "average": "Average",
+      "poor": "Poor"
+    },
+    "water": {
+      "question": "What is the water situation?",
+      "adequate": "Adequate",
+      "dry": "Too Dry",
+      "flooded": "Flooded"
+    },
+    "pest": {
+      "question": "Any pest or disease problems?",
+      "none": "None",
+      "minor": "Minor",
+      "severe": "Severe"
+    },
+    "location": {
+      "question": "Confirm your location",
+      "detecting": "Detecting location...",
+      "detected": "Location detected",
+      "accuracy": "Accuracy: ~{{meters}}m",
+      "failed": "Could not detect location",
+      "use_gps": "Use my location",
+      "select_manually": "Or select manually",
+      "district": "District",
+      "gn_division": "GN Division",
+      "select_district": "Select district",
+      "select_gn": "Select GN division",
+      "submit": "Submit Report"
+    },
+    "success": {
+      "title": "Report Submitted!",
+      "area_summary": "Your area this week",
+      "reports_count": "{{count}} reports received",
+      "average_condition": "Average condition",
+      "back_home": "Back to Home"
+    }
+  },
+  "area": {
+    "title": "My Area",
+    "season": "Maha 2025/26",
+    "overall_condition": "Overall Condition",
+    "based_on": "Based on {{count}} reports",
+    "forecast": "Season Forecast",
+    "above_average": "Above Average",
+    "average": "Average",
+    "below_average": "Below Average",
+    "confidence": "Confidence",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "offline": {
+    "banner": "You're offline. Reports will sync when connected.",
+    "saved": "Saved offline. Will sync later.",
+    "syncing": "Syncing {{count}} reports...",
+    "sync_failed": "Sync failed. Tap to retry.",
+    "pending": "{{count}} pending"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "my_location": "My Location",
+    "change": "Change",
+    "offline_data": "Offline Data",
+    "pending_reports": "Pending reports",
+    "last_sync": "Last sync",
+    "sync_now": "Sync Now",
+    "clear_cache": "Clear Cache",
+    "help": "Help & FAQ",
+    "contact": "Contact Support",
+    "privacy": "Privacy Policy",
+    "about": "About Aswenna",
+    "sign_out": "Sign Out",
+    "version": "Version"
+  },
+  "onboarding": {
+    "welcome": "Welcome to Aswenna",
+    "subtitle": "Help predict crop yields for your community",
+    "get_started": "Get Started",
+    "phone": {
+      "title": "Enter your phone number",
+      "placeholder": "7X XXX XXXX",
+      "continue": "Continue"
+    },
+    "location": {
+      "title": "Where is your farm?",
+      "use_current": "Use my current location",
+      "or_select": "Or select manually"
+    },
+    "done": {
+      "title": "You're all set!",
+      "subtitle": "Start by submitting your first report",
+      "start": "Start Reporting"
+    }
+  }
+}
