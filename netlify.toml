@@ -1,7 +1,9 @@
 [build]
-  base = "apps/web"
-  publish = "dist"
-  command = "cd ../.. && pnpm install && pnpm build"
+  publish = "apps/web/dist"
+  command = "corepack enable && pnpm install && pnpm build"
+
+[build.environment]
+  NODE_VERSION = "20"
 
 [[redirects]]
   from = "/*"
